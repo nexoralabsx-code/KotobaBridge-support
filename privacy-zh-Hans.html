@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>隐私政策 — 言桥（KotobaBridge）</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand-row">
+        <span class="seal">言</span>
+        <a class="brand-name" href="index.html">言桥 / KotobaBridge</a>
+      </div>
+      <h1>隐私政策</h1>
+      <nav>
+        <a href="support-zh-Hans.html">支持</a>
+        <a href="faq-zh-Hans.html">常见问题</a>
+        <a href="privacy.html" lang="ja">日本語</a>
+      </nav>
+    </header>
+
+    <main>
+      <p>言桥（KotobaBridge，以下简称“本应用”）尊重用户隐私，并按以下说明处理相关数据。</p>
+
+      <h2>1. 本地与 iCloud 存储的数据</h2>
+      <p>生词本、收藏例句、分组、复习记录、搜索历史与学习统计默认保存在您的设备本地。如您在设备上开启了 iCloud，生词本、收藏例句及复习记录将通过 Apple iCloud（CloudKit 私有数据库）在您的个人设备间自动同步；开发者无法查看或访问您的 iCloud 私有数据。</p>
+
+      <h2>2. 发送至外部服务的数据与用途</h2>
+      <p>本应用无需注册账号即可使用。仅在您使用以下功能时，才会通过 HTTPS 加密发送最少必要数据：</p>
+      <ul>
+        <li><strong>AI 词典补充与共享缓存查询</strong>：当您查看未收录词条或点击“获取 AI 补充”时，应用会将待查词汇、翻译方向、匿名 UID 与 App Check 令牌发送至 Firebase Functions。首次生成该词条时，仅将词汇与方向发送至 OpenAI API（启用 <code>store: false</code>，不用于模型训练），并将结果写入 Firestore 共享缓存以提升后续查询速度。</li>
+        <li><strong>例句自然 AI 发音（TTS）</strong>：当本机尚未安装对应语言的高品质系统语音并播放例句时，会将例句文本与语种代码经由 Firebase Functions 发送至 OpenAI TTS API 合成语音，并在服务端与本地进行缓存。</li>
+        <li><strong>反馈、译文纠错与未收录词统计</strong>：当您主动提交应用反馈或译文报告时，应用会发送您填写的内容、词条、App/系统版本、设备类别、语言区域与匿名 UID 至 Firebase（Firestore），仅用于改进词典质量与修复问题。</li>
+      </ul>
+
+      <h2>3. 第三方服务</h2>
+      <ul>
+        <li><strong>Google Firebase / Google Cloud</strong>（匿名身份认证、App Check、Cloud Functions、Cloud Firestore）</li>
+        <li><strong>OpenAI API</strong>（AI 词典补充与例句语音合成）</li>
+        <li><strong>Apple iCloud / CloudKit 与 Apple Translation</strong>（跨设备同步与端侧翻译）</li>
+      </ul>
+
+      <h2>4. 广告与追踪</h2>
+      <p>本应用不包含任何第三方广告 SDK，不会将数据用于广告投放或跨应用/跨网站追踪。</p>
+
+      <h2>5. 数据删除与联系方式</h2>
+      <p>卸载应用即可清除本地数据；iCloud 数据可在 iPhone「设置」→「Apple 账户」→「iCloud」中管理或删除。如需删除提交至 Firebase 的反馈数据或咨询隐私问题，请联系：</p>
+      <div class="card">
+        <strong>联系邮箱：</strong><a href="mailto:nexoralabsx@gmail.com">nexoralabsx@gmail.com</a>
+      </div>
+    </main>
+
+    <footer>
+      <p>生效日期：2026年12月9日 ／ 最后更新：2026年12月9日</p>
+    </footer>
+  </div>
+</body>
+</html>
