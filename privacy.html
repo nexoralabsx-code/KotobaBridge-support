@@ -32,14 +32,14 @@
       <p>本アプリはアカウント登録不要で利用できます。以下の機能を使用した場合に限り、必要最小限のデータを暗号化通信（HTTPS）で送信します。</p>
       <ul>
         <li><strong>AI 辞書補足・共有キャッシュ照会</strong>：利用者が辞書未収録語の詳細を開いた場合や「AI補足を取得」を押した場合、対象語・検索方向・匿名認証 UID・App Check トークンを Firebase Functions へ送信します。キャッシュ未登録の語を生成する際、対象語と検索方向のみを OpenAI API へ送信し、生成結果を辞書品質向上と高速化のため共有キャッシュ（Firestore）に保存します。OpenAI API は <code>store: false</code> で呼び出され、API 経由データはモデル学習に使用されません。</li>
-        <li><strong>例文の自然な AI 発音（TTS）</strong>：端末に高品質なシステム音声が未導入の言語で例文を再生した場合、該当例文テキストと言語コードを Firebase Functions 経由で OpenAI TTS API へ送信し、生成された音声を共有キャッシュおよび端末キャッシュに保存します。</li>
+        <li><strong>例文の自然な AI 発音（TTS）</strong>：端末に高品質なシステム音声が未導入の言語で例文を再生した場合、該当例文テキストと言語コードを Firebase Functions 経由で Google Cloud Text-to-Speech へ送信し、生成された音声を共有キャッシュおよび端末キャッシュに保存します。</li>
         <li><strong>辞書改善フィードバック・翻訳報告・未収録検索ログ</strong>：利用者が明示的にフィードバックや翻訳報告を送信した場合、入力された内容、対象語、アプリ／OS バージョン、端末種別、言語設定、匿名 UID を Firebase（Firestore）へ送信し、辞書品質および不具合の改善に利用します。</li>
       </ul>
 
       <h2>3. 第三者サービスの利用</h2>
       <ul>
-        <li><strong>Google Firebase / Google Cloud</strong>（匿名認証、App Check、Cloud Functions、Cloud Firestore）</li>
-        <li><strong>OpenAI API</strong>（AI 辞書補足および例文音声合成）</li>
+        <li><strong>Google Firebase / Google Cloud</strong>（匿名認証、App Check、Cloud Functions、Cloud Firestore、Cloud Text-to-Speech）</li>
+        <li><strong>OpenAI API</strong>（AI 辞書補足）</li>
         <li><strong>Apple iCloud / CloudKit・Apple Translation</strong>（データ同期およびオンデバイス翻訳）</li>
       </ul>
 

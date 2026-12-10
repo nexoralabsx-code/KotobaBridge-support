@@ -32,14 +32,14 @@
       <p>本 App 無需註冊帳號即可使用。僅在您使用以下功能時，才會透過 HTTPS 加密傳送最少必要資料：</p>
       <ul>
         <li><strong>AI 詞典補充與共享快取查詢</strong>：當您檢視未收錄詞條或點擊「取得 AI 補充」時，App 會將待查詞彙、翻譯方向、匿名 UID 與 App Check 權杖傳送至 Firebase Functions。首次產生該詞條時，僅將詞彙與方向傳送至 OpenAI API（啟用 <code>store: false</code>，不用於模型訓練），並將結果寫入 Firestore 共享快取以提升後續查詢速度。</li>
-        <li><strong>例句自然 AI 發音（TTS）</strong>：當本機尚未安裝對應語言的高品質系統語音並播放例句時，會將例句文字與語種代碼經由 Firebase Functions 傳送至 OpenAI TTS API 合成語音，並於伺服器與本地快取。</li>
+        <li><strong>例句自然 AI 發音（TTS）</strong>：當本機尚未安裝對應語言的高品質系統語音並播放例句時，會將例句文字與語種代碼經由 Firebase Functions 傳送至 Google Cloud Text-to-Speech 合成語音，並於伺服器與本地快取。</li>
         <li><strong>意見回饋、譯文回報與未收錄詞統計</strong>：當您主動提交 App 意見回饋或譯文回報時，App 會傳送您填寫的內容、詞條、App／系統版本、裝置類別、語言地區與匿名 UID 至 Firebase（Firestore），僅用於改進詞典品質與修正問題。</li>
       </ul>
 
       <h2>3. 第三方服務</h2>
       <ul>
-        <li><strong>Google Firebase / Google Cloud</strong>（匿名身分驗證、App Check、Cloud Functions、Cloud Firestore）</li>
-        <li><strong>OpenAI API</strong>（AI 詞典補充與例句語音合成）</li>
+        <li><strong>Google Firebase / Google Cloud</strong>（匿名身分驗證、App Check、Cloud Functions、Cloud Firestore、Cloud Text-to-Speech）</li>
+        <li><strong>OpenAI API</strong>（AI 詞典補充）</li>
         <li><strong>Apple iCloud / CloudKit 與 Apple Translation</strong>（跨裝置同步與裝置端翻譯）</li>
       </ul>
 
