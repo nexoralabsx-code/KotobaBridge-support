@@ -26,14 +26,14 @@
       <p>言桥（KotobaBridge，以下简称“本应用”）尊重用户隐私，并按以下说明处理相关数据。</p>
 
       <h2>1. 本地与 iCloud 存储的数据</h2>
-      <p>生词本、收藏例句、分组、复习记录、搜索历史与学习统计默认保存在您的设备本地。如您在设备上开启了 iCloud，生词本、收藏例句及复习记录将通过 Apple iCloud（CloudKit 私有数据库）在您的个人设备间自动同步；开发者无法查看或访问您的 iCloud 私有数据。</p>
+      <p>搜索历史与学习统计仅保存在您的设备本地。生词本、收藏例句、分组与复习记录保存在设备本地；如您在设备上开启了 iCloud，生词本、收藏例句及复习记录将通过 Apple iCloud（CloudKit 私有数据库）在您的个人设备间自动同步，开发者无法查看或访问。</p>
 
-      <h2>2. 发送至外部服务的数据与用途</h2>
-      <p>本应用无需注册账号即可使用。仅在您使用以下功能时，才会通过 HTTPS 加密发送最少必要数据：</p>
+      <h2>2. 发送至外部服务的数据与用途（需主动同意）</h2>
+      <p>本应用无需注册账号，默认完全离线运行。仅在您于应用内明确同意启用“云端与 AI 功能”（或主动点击提交反馈/译文报告）时，才会通过 HTTPS 加密发送最少必要数据。您可随时在设置中关闭此功能。</p>
       <ul>
-        <li><strong>AI 词典补充与共享缓存查询</strong>：当您查看未收录词条或点击“获取 AI 补充”时，应用会将待查词汇、翻译方向、匿名 UID 与 App Check 令牌发送至 Firebase Functions。首次生成该词条时，仅将词汇与方向发送至 OpenAI API（启用 <code>store: false</code>，不用于模型训练），并将结果写入 Firestore 共享缓存以提升后续查询速度。</li>
-        <li><strong>例句自然 AI 发音（TTS）</strong>：当本机尚未安装对应语言的高品质系统语音并播放例句时，会将例句文本与语种代码经由 Firebase Functions 发送至 Google Cloud Text-to-Speech 合成语音，并在服务端与本地进行缓存。</li>
-        <li><strong>反馈、译文纠错与未收录词统计</strong>：当您主动提交应用反馈或译文报告时，应用会发送您填写的内容、词条、App/系统版本、设备类别、语言区域与匿名 UID 至 Firebase（Firestore），仅用于改进词典质量与修复问题。</li>
+        <li><strong>AI 词典补充与共享缓存查询</strong>：启用云端与 AI 功能后查询未收录词条时，应用会将待查词汇、翻译方向、匿名 UID 与 App Check 令牌发送至 Firebase Functions。首次生成该词条时，仅将词汇与方向发送至 OpenAI API（启用 <code>store: false</code>，不用于模型训练），并将不含个人信息的常规词条结果写入 Firestore 共享缓存。</li>
+        <li><strong>例句云端发音（Google Cloud Text-to-Speech）</strong>：启用云端与 AI 功能且本机未安装对应语言高品质系统语音时，播放例句会将例句文本与语种代码经由 Firebase Functions 发送至 Google Cloud Text-to-Speech 合成语音，并将不含个人信息的常规例句音频写入共享与本地缓存。</li>
+        <li><strong>未收录词统计、译文纠错与反馈</strong>：启用云端与 AI 功能时的未收录词，以及您主动提交的反馈或译文报告，会将内容、词条、App/系统版本、设备类别、语言区域与匿名 UID/安装 ID 发送至 Firebase（Firestore），仅用于改进词典质量与修复问题。</li>
       </ul>
 
       <h2>3. 第三方服务</h2>
@@ -46,8 +46,8 @@
       <h2>4. 广告与追踪</h2>
       <p>本应用不包含任何第三方广告 SDK，不会将数据用于广告投放或跨应用/跨网站追踪。</p>
 
-      <h2>5. 数据删除与联系方式</h2>
-      <p>卸载应用即可清除本地数据；iCloud 数据可在 iPhone「设置」→「Apple 账户」→「iCloud」中管理或删除。如需删除提交至 Firebase 的反馈数据或咨询隐私问题，请联系：</p>
+      <h2>5. 数据删除、匿名账号删除与联系方式</h2>
+      <p>您可随时在应用内「设置 → 云端与 AI 隐私 → 删除云端使用数据与匿名账号」中，直接删除 Firebase 匿名账号及关联的配额、已提交反馈、译文报告与未收录词记录。卸载应用即可清除本地数据；iCloud 数据可在 iPhone「设置」→「Apple 账户」→「iCloud」中管理或删除。如有其他隐私咨询，请联系：</p>
       <div class="card">
         <strong>联系邮箱：</strong><a href="mailto:nexoralabsx@gmail.com">nexoralabsx@gmail.com</a>
       </div>
