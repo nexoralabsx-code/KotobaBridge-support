@@ -31,9 +31,9 @@
       <h2>2. 傳送至外部服務的資料與用途（需主動同意）</h2>
       <p>本 App 無需註冊帳號，預設完全離線運作。僅在您於 App 內明確同意啟用「雲端與 AI 功能」（或主動點擊提交意見／譯文回報）時，才會透過 HTTPS 加密傳送最少必要資料。您可隨時於設定中關閉此功能。</p>
       <ul>
-        <li><strong>AI 詞典補充與共享快取查詢</strong>：啟用雲端與 AI 功能後查詢未收錄詞條時，App 會將待查詞彙、翻譯方向、匿名 UID 與 App Check 權杖傳送至 Firebase Functions。首次產生該詞條時，僅將詞彙與方向傳送至 OpenAI API（啟用 <code>store: false</code>，不用於模型訓練），並將不含個人資訊的一般詞條結果寫入 Firestore 共享快取。</li>
-        <li><strong>例句雲端發音（Google Cloud Text-to-Speech）</strong>：啟用雲端與 AI 功能且本機未安裝對應語言高品質系統語音時，播放例句會將例句文字與語種代碼經由 Firebase Functions 傳送至 Google Cloud Text-to-Speech 合成語音，並將不含個人資訊的一般例句音訊寫入共享與本地快取。</li>
-        <li><strong>未收錄詞統計、譯文回報與意見回饋</strong>：啟用雲端與 AI 功能時的未收錄詞，以及您主動提交的意見回饋或譯文回報，會將內容、詞條、App／系統版本、裝置類別、語言地區與匿名 UID／安裝 ID 傳送至 Firebase（Firestore），僅用於改進詞典品質與修正問題。</li>
+        <li><strong>AI 詞典補充</strong>：啟用雲端與 AI 功能並主動點擊「AI 補充」時，App 會將待查詞彙、翻譯方向、匿名 UID 與 App Check 權杖傳送至 Firebase Functions，並僅將詞彙與方向傳送至 OpenAI API（啟用 <code>store: false</code>，不用於模型訓練；OpenAI 標準濫用監控可能最長保留 30 天）。產生結果僅回傳給目前裝置，不寫入面向其他使用者的共享快取。</li>
+        <li><strong>例句雲端發音（Google Cloud Text-to-Speech）</strong>：啟用雲端與 AI 功能且本機未安裝對應語言高品質系統語音時，播放例句會將例句文字與語種代碼經由 Firebase Functions 傳送至 Google Cloud Text-to-Speech 合成語音。產生的音訊僅儲存於您的裝置本地快取，不寫入伺服器共享快取。</li>
+        <li><strong>譯文回報與意見回饋</strong>：僅在您主動點擊提交意見回饋或譯文回報時，才會將內容、詞條、App／系統版本、裝置類別、語言地區與匿名 UID／安裝 ID 傳送至 Firebase（Firestore），僅用於改進詞典品質與修正問題（不會自動上報未收錄搜尋詞）。</li>
       </ul>
 
       <h2>3. 第三方服務</h2>
@@ -57,7 +57,7 @@
     </main>
 
     <footer>
-      <p>生效日期：2026年12月9日 ／ 最後更新：2026年12月9日</p>
+      <p>生效日期：2026年12月9日 ／ 最後更新：2026年12月13日</p>
     </footer>
   </div>
 </body>

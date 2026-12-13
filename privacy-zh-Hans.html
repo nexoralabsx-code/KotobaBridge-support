@@ -31,9 +31,9 @@
       <h2>2. 发送至外部服务的数据与用途（需主动同意）</h2>
       <p>本应用无需注册账号，默认完全离线运行。仅在您于应用内明确同意启用“云端与 AI 功能”（或主动点击提交反馈/译文报告）时，才会通过 HTTPS 加密发送最少必要数据。您可随时在设置中关闭此功能。</p>
       <ul>
-        <li><strong>AI 词典补充与共享缓存查询</strong>：启用云端与 AI 功能后查询未收录词条时，应用会将待查词汇、翻译方向、匿名 UID 与 App Check 令牌发送至 Firebase Functions。首次生成该词条时，仅将词汇与方向发送至 OpenAI API（启用 <code>store: false</code>，不用于模型训练），并将不含个人信息的常规词条结果写入 Firestore 共享缓存。</li>
-        <li><strong>例句云端发音（Google Cloud Text-to-Speech）</strong>：启用云端与 AI 功能且本机未安装对应语言高品质系统语音时，播放例句会将例句文本与语种代码经由 Firebase Functions 发送至 Google Cloud Text-to-Speech 合成语音，并将不含个人信息的常规例句音频写入共享与本地缓存。</li>
-        <li><strong>未收录词统计、译文纠错与反馈</strong>：启用云端与 AI 功能时的未收录词，以及您主动提交的反馈或译文报告，会将内容、词条、App/系统版本、设备类别、语言区域与匿名 UID/安装 ID 发送至 Firebase（Firestore），仅用于改进词典质量与修复问题。</li>
+        <li><strong>AI 词典补充</strong>：启用云端与 AI 功能并主动点击“AI 补充”时，应用会将待查词汇、翻译方向、匿名 UID 与 App Check 令牌发送至 Firebase Functions，并仅将词汇与方向发送至 OpenAI API（启用 <code>store: false</code>，不用于模型训练；OpenAI 标准滥用监控可能最长保留 30 天）。生成结果仅返回给当前设备，不写入面向其他用户的共享缓存。</li>
+        <li><strong>例句云端发音（Google Cloud Text-to-Speech）</strong>：启用云端与 AI 功能且本机未安装对应语言高品质系统语音时，播放例句会将例句文本与语种代码经由 Firebase Functions 发送至 Google Cloud Text-to-Speech 合成语音。生成的音频仅保存在您的设备本地缓存中，不写入服务器共享缓存。</li>
+        <li><strong>译文纠错与反馈</strong>：仅在您主动点击提交反馈或译文报告时，才会将内容、词条、App/系统版本、设备类别、语言区域与匿名 UID/安装 ID 发送至 Firebase（Firestore），仅用于改进词典质量与修复问题（不会自动上报未收录搜索词）。</li>
       </ul>
 
       <h2>3. 第三方服务</h2>
@@ -54,7 +54,7 @@
     </main>
 
     <footer>
-      <p>生效日期：2026年12月9日 ／ 最后更新：2026年12月9日</p>
+      <p>生效日期：2026年12月9日 ／ 最后更新：2026年12月13日</p>
     </footer>
   </div>
 </body>
