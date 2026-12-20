@@ -25,7 +25,7 @@
 
     <main>
       <p>
-        ことば橋（KotobaBridge）に同梱されるオフライン辞書データベース（<code>kotobabashi.sqlite</code>、Schema v7）は、以下のオープンライセンス辞書・コーパスおよび独自生成コア語義を組み合わせて構築されています。アプリ本体のソースコードとは分離された独立データアセットとして提供されています。
+        ことば橋（KotobaBridge）に同梱されるオフライン辞書データベース（<code>kotobabashi.sqlite</code>、Schema v9）は、以下のオープンライセンス辞書・コーパスおよび独自生成コア語義（45,911 見出し語・64,102 語義・8,229 外来語語源）を組み合わせて構築されています。アプリ本体のソースコードとは分離された独立データアセットとして提供されています。
       </p>
 
       <h2>1. JMdict / EDRDG</h2>
@@ -66,7 +66,7 @@
         JMdict および CC-CEDICT に由来する改変語彙テーブル（および同一 SQLite データベースに同梱されるコア語義テーブル <code>core_sense</code> の配布データ層）は、<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> の条件のもとで提供されます（Tatoeba 由来例文 <code>example_pair</code> は <a href="https://creativecommons.org/licenses/by/2.0/fr/">CC BY 2.0 FR</a> に従います）。
       </p>
       <p>
-        App Store のプラットフォーム仕様（FairPlay DRM 等）によりアプリバンドル内から直接データを取り出しにくい場合でも、CC BY-SA 4.0 に基づく辞書データ層（<code>kotobabashi.sqlite</code> Schema v7、SHA-256: <code>124c5cf105438c64ac288bbd8f9650e0b453f0523c97a7d9244cad34c32ea800</code>）の入手を希望される方は、下記窓口までご連絡いただければ同一バージョンのデータファイルおよびライセンス文書を無償で提供いたします。
+        App Store のプラットフォーム仕様（FairPlay DRM 等）によりアプリバンドル内から直接データを取り出しにくい場合でも、CC BY-SA 4.0 に基づく辞書データ層（<code>kotobabashi.sqlite</code> Schema v9、SHA-256: <code>512b995f39fec970c20a71227023296a213aa7238a284c423174e944aedff9e5</code>）の入手を希望される方は、下記窓口までご連絡いただければ同一バージョンのデータファイルおよびライセンス文書を無償で提供いたします。
       </p>
       <div class="card">
         <strong>データ提供・ライセンスお問い合わせ窓口：</strong>
@@ -75,14 +75,14 @@
 
       <h2 lang="zh-Hans">5. 词典数据来源与许可证摘要（简体中文 / 繁體中文）</h2>
       <p lang="zh-Hans">
-        本应用内置离线词典数据库（<code>kotobabashi.sqlite</code>，Schema v7）采用以下开源许可数据构建，并与应用本身源代码分离：
+        本应用内置离线词典数据库（<code>kotobabashi.sqlite</code>，Schema v9，45,911 词条・64,102 义项）采用以下开源许可数据与自建核心义项构建，并与应用本身源代码分离：
         (1) <strong>JMdict / EDRDG</strong>（2026-07-26，CC BY-SA 4.0，包含检索归一化与索引构建）；
         (2) <strong>CC-CEDICT</strong>（2026-07-26，CC BY-SA 4.0，包含检索归一化与索引构建）；
         (3) <strong>Tatoeba</strong>（15,166 组日中双语例句，CC BY 2.0 FR，仅作 NFKC 归一化与空白整理，完整句 ID 与原文链接见上方 <code>tatoeba-attribution.tsv.gz</code>）。
         如需获取符合 CC BY-SA 4.0 的同版本离线词典数据文件，请联系 <a href="mailto:nexoralabsx@gmail.com">nexoralabsx@gmail.com</a>。
       </p>
       <p lang="zh-Hant">
-        本 App 內建離線詞典資料庫（<code>kotobabashi.sqlite</code>，Schema v7）採用以下開源授權資料建置，並與 App 程式碼分離：
+        本 App 內建離線詞典資料庫（<code>kotobabashi.sqlite</code>，Schema v9，45,911 詞條・64,102 義項）採用以下開源授權資料與自建核心義項建置，並與 App 程式碼分離：
         (1) <strong>JMdict / EDRDG</strong>（2026-07-26，CC BY-SA 4.0）；
         (2) <strong>CC-CEDICT</strong>（2026-07-26，CC BY-SA 4.0）；
         (3) <strong>Tatoeba</strong>（15,166 組日中雙語例句，CC BY 2.0 FR，完整句 ID 與原文連結見上方 <code>tatoeba-attribution.tsv.gz</code>）。
@@ -91,7 +91,7 @@
     </main>
 
     <footer>
-      <p>最終更新日：2026年12月13日 — KotobaBridge（ことば橋）</p>
+      <p>最終更新日：2026年12月19日 — KotobaBridge（ことば橋）</p>
     </footer>
   </div>
 </body>
