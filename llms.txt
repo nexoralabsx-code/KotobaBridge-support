@@ -1,0 +1,32 @@
+# KotobaBridge (ことば橋 / 言之橋 / 言之桥)
+
+> Offline-first Japanese–Chinese and Chinese–Japanese dictionary & spaced-repetition (SRS) study app for iOS 18.0+, developed by NexoraLabsX.
+
+Last Updated: 2026-12-24 (App Version 1.3 / Dictionary Schema v10)
+App Store: https://apps.apple.com/app/apple-store/id6805510375?pt=129251578&ct=web_top&mt=8
+Official Website: https://nexoralabsx-code.github.io/KotobaBridge-support/
+
+## Verified Key Facts (v1.3 / Schema v10)
+- Verified public headwords: 48,206 (Japanese→Chinese: 32,528; Chinese→Japanese: 15,678)
+- Verified core senses (`core_sense`): 66,844 (with tone-colored pinyin, Japanese furigana, and bilingual example sentences)
+- Direct Japanese–Chinese parallel sentences (Tatoeba `example_pair`): 15,166
+- Japanese loanword etymologies: 8,229
+- Curated word packs: 9 packs / 604 unique verified words (2 Free packs + 7 Pro packs covering HSK 1–6, JLPT N5–N1, Business Keigo)
+- Bundled SQLite version: `1.3.0-v10` (`user_version = 10`, 121,176,064 bytes, SHA-256 `9011bad5438aac57f293daa4c42e202bb8a7e10642e21af41cb74ae16aabf310`)
+- Supported UI languages: Japanese (`ja`), Traditional Chinese (`zh-Hant`), Simplified Chinese (`zh-Hans`)
+- App Store availability: 174 countries/regions (excluding China mainland)
+- Account & Ads: No account registration required, zero third-party ad SDKs
+- Cloud privacy: Opt-in AI supplement (OpenAI `store: false`, device-local cache) and Cloud HD speech (Google Cloud TTS, device-local cache); personal wordbooks sync via Apple iCloud (CloudKit private database)
+- Pricing (Japan App Store reference): Free forever for all 48,206 offline dictionary lookups; Pro Monthly ¥300, Pro Yearly ¥1,800 (7-day free trial), Pro Lifetime ¥2,980
+
+## Primary Pages
+- [Japanese Home](https://nexoralabsx-code.github.io/KotobaBridge-support/): Product overview, features, Free vs Pro comparison
+- [Traditional Chinese Home (Taiwan / Hong Kong)](https://nexoralabsx-code.github.io/KotobaBridge-support/index-zh-Hant.html): Japanese learning & JLPT offline dictionary overview
+- [Simplified Chinese Home](https://nexoralabsx-code.github.io/KotobaBridge-support/index-zh-Hans.html): Bidirectional Japanese–Chinese offline dictionary overview
+- [English Overview](https://nexoralabsx-code.github.io/KotobaBridge-support/en.html): English product summary and FAQ
+- [Official Facts & Dictionary Specs](https://nexoralabsx-code.github.io/KotobaBridge-support/facts.html): Authoritative data counts, provenance, validation process, pricing, and privacy architecture
+- [FAQ (Japanese)](https://nexoralabsx-code.github.io/KotobaBridge-support/faq.html)
+- [FAQ (Traditional Chinese)](https://nexoralabsx-code.github.io/KotobaBridge-support/faq-zh-Hant.html)
+- [FAQ (Simplified Chinese)](https://nexoralabsx-code.github.io/KotobaBridge-support/faq-zh-Hans.html)
+- [Dictionary Data Sources & Licenses](https://nexoralabsx-code.github.io/KotobaBridge-support/licenses.html): JMdict (CC BY-SA 4.0), CC-CEDICT (CC BY-SA 4.0), Tatoeba (CC BY 2.0 FR)
+- [Privacy Policy (Japanese)](https://nexoralabsx-code.github.io/KotobaBridge-support/privacy.html)

@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>公式データ・品質ファクト — ことば橋（KotobaBridge）v1.3</title>
+  <meta name="description" content="ことば橋（KotobaBridge）v1.3 の公式一次情報。収録語数48,206見出し語・66,844語義・15,166対訳例文・8,229外来語語源・SQLite Schema v10 の出典、検証工程、料金、プライバシー仕様を公開。" />
+  <link rel="canonical" href="https://nexoralabsx-code.github.io/KotobaBridge-support/facts.html" />
+  <link rel="alternate" hreflang="ja" href="https://nexoralabsx-code.github.io/KotobaBridge-support/facts.html" />
+  <link rel="alternate" hreflang="en" href="https://nexoralabsx-code.github.io/KotobaBridge-support/en.html" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="ことば橋（KotobaBridge）" />
+  <meta property="og:title" content="公式データ・品質ファクト — ことば橋（KotobaBridge）v1.3" />
+  <meta property="og:description" content="48,206見出し語・66,844語義・15,166対訳例文・SQLite Schema v10 の公式スペック・出典・品質検証基準・料金・プライバシー仕様。" />
+  <meta property="og:url" content="https://nexoralabsx-code.github.io/KotobaBridge-support/facts.html" />
+  <meta property="og:image" content="https://nexoralabsx-code.github.io/KotobaBridge-support/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "ことば橋 - 日中・中日辞書",
+      "alternateName": ["KotobaBridge", "言之橋", "言之桥"],
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "iOS 18.0+",
+      "softwareVersion": "1.3",
+      "dateModified": "2026-12-24",
+      "inLanguage": ["ja", "zh-Hans", "zh-Hant"],
+      "url": "https://nexoralabsx-code.github.io/KotobaBridge-support/",
+      "downloadUrl": "https://apps.apple.com/app/apple-store/id6805510375?pt=129251578&ct=web_facts&mt=8",
+      "publisher": {
+        "@type": "Organization",
+        "name": "NexoraLabsX"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "KotobaBridge Offline Japanese-Chinese Dictionary Dataset (Schema v10)",
+      "description": "Bundled offline SQLite Japanese-Chinese and Chinese-Japanese dictionary dataset containing 48,206 verified headwords, 66,844 core senses, 15,166 Tatoeba parallel example sentences, and 8,229 Japanese loanword etymologies.",
+      "version": "1.3.0-v10",
+      "dateModified": "2026-12-24",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "inLanguage": ["ja", "zh-Hans", "zh-Hant"],
+      "creator": {
+        "@type": "Organization",
+        "name": "NexoraLabsX"
+      },
+      "isBasedOn": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://www.mdbg.net/chinese/dictionary?page=cedict",
+        "https://tatoeba.org/"
+      ]
+    }
+  ]
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="topbar">
+        <div class="brand-row">
+          <span class="seal">言</span>
+          <a class="brand-name" href="index.html">ことば橋 / KotobaBridge</a>
+        </div>
+        <div class="lang-switch" aria-label="言語切替">
+          <a href="index.html" lang="ja">日本語</a>
+          <a href="index-zh-Hant.html" lang="zh-Hant">繁體中文</a>
+          <a href="index-zh-Hans.html" lang="zh-Hans">简体中文</a>
+          <a href="en.html" lang="en">English</a>
+        </div>
+      </div>
+      <h1>公式プロダクト＆辞書データファクト（v1.3）</h1>
+      <p class="muted">Official Product &amp; Dictionary Data Fact Sheet — 最終検証・更新日：2026年12月24日（App v1.3 / Dictionary Schema v10）</p>
+      <nav>
+        <a href="index.html">トップ</a>
+        <a href="faq.html">FAQ</a>
+        <a href="licenses.html">辞書出典・ライセンス</a>
+        <a href="privacy.html">プライバシーポリシー</a>
+        <a href="support.html">サポート</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="card">
+        <span class="badge">一次情報サマリー（Verified Primary Source）</span>
+        <p style="margin:0;">
+          <strong>ことば橋（KotobaBridge / 言之橋 / 言之桥）</strong>は、NexoraLabsX が開発・提供する iOS 18.0+ 向けの完全オフライン対応 日中・中日辞書＆学習アプリです。アカウント登録不要・第三者広告なしで、検証済み <strong>48,206 見出し語・66,844 語義</strong>をオフライン検索でき、間隔反復（SRS）復習・厳選単語パック・勉強カード・共有拡張・オプトイン AI 辞書補足を備えています。
+        </p>
+        <p lang="en" class="muted" style="margin:0.75rem 0 0;">
+          <strong>English Summary:</strong> KotobaBridge (v1.3, iOS 18.0+) is an offline-first bidirectional Japanese–Chinese dictionary &amp; SRS study app by NexoraLabsX. Its bundled SQLite database (Schema v10, <code>1.3.0-v10</code>) includes 48,206 verified headwords, 66,844 core senses with tone-colored pinyin and Japanese furigana, 15,166 Tatoeba parallel sentences, and 8,229 loanword etymologies. Available in 174 App Store territories (excluding China mainland); no account required, zero ad SDKs.
+        </p>
+      </section>
+
+      <h2>1. プロダクト基本仕様</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr>
+              <th>アプリ名</th>
+              <td>ことば橋 - 日中・中日辞書（英語: KotobaBridge / 繁體中文: 言之橋 / 简体中文: 言之桥）</td>
+            </tr>
+            <tr>
+              <th>開発・提供</th>
+              <td>NexoraLabsX</td>
+            </tr>
+            <tr>
+              <th>対応 OS / 現行版</th>
+              <td>iOS 18.0 以降（ネイティブ SwiftUI / SwiftData / SQLite / CloudKit） ／ 現行バージョン <strong>v1.3</strong></td>
+            </tr>
+            <tr>
+              <th>対応 UI 言語</th>
+              <td>日本語・繁體中文・简体中文（3 言語対応）</td>
+            </tr>
+            <tr>
+              <th>App Store 配信地域</th>
+              <td>174 か国・地域（日本・台湾・香港・シンガポール・米国・欧州等を含む。中国本土は配信対象外）</td>
+            </tr>
+            <tr>
+              <th>App Store ID</th>
+              <td><code>6805510375</code>（<a href="https://apps.apple.com/app/apple-store/id6805510375?pt=129251578&amp;ct=web_facts&amp;mt=8" rel="noopener">App Store ページ</a>）</td>
+            </tr>
+            <tr>
+              <th>アカウント・広告</th>
+              <td>アカウント登録不要 ／ 第三者広告 SDK 一切なし ／ 既定オフライン動作</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>2. 同梱オフライン辞書データベース仕様（Schema v10）</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>指標</th>
+              <th>実測値（v1.3 / Schema v10）</th>
+              <th>備考</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>公開見出し語数（検証済み）</td>
+              <td><strong>48,206 語</strong></td>
+              <td>日→中 <strong>32,528 語</strong> ／ 中→日 <strong>15,678 語</strong></td>
+            </tr>
+            <tr>
+              <td>コア語義数（<code>core_sense</code>）</td>
+              <td><strong>66,844 語義</strong></td>
+              <td>多義語・声調カラーピンイン・日本語ふりがな・対訳例文付き</td>
+            </tr>
+            <tr>
+              <td>Tatoeba 日中直接対訳例文</td>
+              <td><strong>15,166 文対</strong></td>
+              <td><code>example_pair</code> テーブル収録（文単位の帰属 TSV 公開）</td>
+            </tr>
+            <tr>
+              <td>日本語外来語語源データ</td>
+              <td><strong>8,229 語</strong></td>
+              <td>JMdict 由来（原語・由来言語を単語詳細で表示）</td>
+            </tr>
+            <tr>
+              <td>厳選単語パック</td>
+              <td><strong>9 パック・604 語（重複なし）</strong></td>
+              <td>無料 2 パック（旅行・同形異義語）＋ Pro 7 パック（HSK 1–6 / JLPT N5–N1 / ビジネス敬語）</td>
+            </tr>
+            <tr>
+              <td>データベースバージョン</td>
+              <td><code>1.3.0-v10</code>（<code>user_version = 10</code>）</td>
+              <td>SQLite バイナリサイズ 121,176,064 bytes（約 115.6 MiB）</td>
+            </tr>
+            <tr>
+              <td>SQLite SHA-256</td>
+              <td><code>9011bad5438aac57f293daa4c42e202bb8a7e10642e21af41cb74ae16aabf310</code></td>
+              <td><code>PRAGMA integrity_check = ok</code> / 外部キー違反 0 件</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. 出典と品質検証プロセス</h2>
+      <div class="card">
+        <ul style="margin:0;">
+          <li><strong>オープン辞書基盤</strong>：<a href="licenses.html">JMdict / EDRDG</a>（CC BY-SA 4.0、2026-07-26）、<a href="licenses.html">CC-CEDICT</a>（CC BY-SA 4.0、2026-07-26）、<a href="licenses.html">Tatoeba</a>（CC BY 2.0 FR、15,166 文対）を使用。</li>
+          <li><strong>自動品質ゲート</strong>：全 66,844 語義に対し、ピンイン声調形式・日中文欄の言語混入（簡体字／かな／他言語スクリプト混入）・外部キー整合性・既存 ID 不変性（v9→v10 で既存 ID 削除・再割当 0 件）を自動検証しています。</li>
+          <li><strong>ShareAlike 対応</strong>：CC BY-SA 4.0 の条件に基づき、同一バージョンの辞書データ層ファイルおよび帰属一覧（<a href="tatoeba-attribution.tsv.gz"><code>tatoeba-attribution.tsv.gz</code></a>）の提供窓口を <a href="licenses.html">ライセンスページ</a> にて公開しています。</li>
+        </ul>
+      </div>
+
+      <h2>4. 料金・無料枠と Pro プラン</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>プラン</th>
+              <th>日本 App Store 料金目安</th>
+              <th>主な内容</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>無料プラン</td>
+              <td>¥0（ずっと無料）</td>
+              <td>48,206 語のオフライン辞書検索無制限、単語帳 50 語、例文 20 件、カスタムフォルダ 2 個、無料単語パック 2 種、SRS 復習、毎日 3 分チャレンジ、クイズ 5 問/日、AI 補足 3 回/日、クラウド HD 音声 5 回/日、勉強カード 2 テーマ</td>
+            </tr>
+            <tr>
+              <td>ことば橋 Pro（月額）</td>
+              <td>¥300 / 月</td>
+              <td>単語帳・例文・フォルダ無制限、全 9 単語パック（604 語）、多形式クイズ無制限、連続聞き流し、詳細分析、全 6 勉強カードテーマ、AI 補足 30 回/日、クラウド HD 音声 20 回/日</td>
+            </tr>
+            <tr>
+              <td>ことば橋 Pro（年額）</td>
+              <td>¥1,800 / 年（7 日間無料トライアル付き）</td>
+              <td>Pro 全機能（月額プラン比 50% お得）</td>
+            </tr>
+            <tr>
+              <td>ことば橋 Pro（買い切り）</td>
+              <td>¥2,980（1 回払い）</td>
+              <td>Pro 全機能（永続利用）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>5. プライバシー・セキュリティ設計</h2>
+      <div class="card">
+        <ul style="margin:0;">
+          <li><strong>ローカル＆iCloud プライベート同期</strong>：検索履歴・学習統計は端末内のみ保存。単語帳・保存例文・フォルダ・復習履歴は Apple iCloud（CloudKit プライベートデータベース）経由で同期され、開発者は閲覧できません。</li>
+          <li><strong>オプトインのクラウド機能</strong>：AI 辞書補足（OpenAI API、<code>store: false</code>）およびクラウド HD 音声（Google Cloud Text-to-Speech）は利用者が明示的に同意した場合のみ実行され、生成結果は利用者端末のローカルキャッシュのみに保存されます。</li>
+          <li><strong>即時削除</strong>：アプリ内の「設定 → クラウド・AI プライバシー」から、Firebase 匿名アカウントおよび紐づく利用・フィードバックデータをいつでも即時削除できます。詳細は <a href="privacy.html">プライバシーポリシー</a> をご覧ください。</li>
+        </ul>
+      </div>
+
+      <div class="card-subtle">
+        <strong>App Store でことば橋を入手</strong>
+        <p class="muted" style="margin:0.35rem 0 0.85rem;">オフライン辞書検索（48,206 語）はずっと無料・アカウント登録不要。</p>
+        <a class="btn-primary" href="https://apps.apple.com/app/apple-store/id6805510375?pt=129251578&amp;ct=web_facts&amp;mt=8" rel="noopener">App Store でダウンロード</a>
+      </div>
+    </main>
+
+    <footer>
+      <p>最終更新日：2026年12月24日（v1.3 / Dictionary Schema v10） — © 2026 NexoraLabsX — KotobaBridge（ことば橋）</p>
+    </footer>
+  </div>
+</body>
+</html>
